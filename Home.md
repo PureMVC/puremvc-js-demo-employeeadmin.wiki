@@ -5,7 +5,7 @@ This demo illustrates techniques for performing routine maintenance operations i
 * [Discussion](http://forums.puremvc.org/index.php?topic=851.0)
 
 ## Screenshot
-![PureMVC JavaScript Demo: Employee Admin](http://puremvc.org/pages/images/screenshots/PureMVC-Shot-JS-EmployeeAdmin.png?A)
+![PureMVC JavaScript Demo: Employee Admin](http://puremvc.org/pages/images/screenshots/PureMVC-Shot-JS-EmployeeAdmin.png?github)
 
 ## Status
 Production - [Version 1.1](https://github.com/PureMVC/puremvc-js-demo-employeeadmin/blob/master/version.txt)
